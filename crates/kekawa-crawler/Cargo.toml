@@ -1,0 +1,9 @@
+[package]
+name = "kekawa-crawler"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+kekawa-core = { path = "../kekawa-core" }
+serde = { version = "1.0", features = ["derive"] }

@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "crates/kekawa-core",
+    "crates/kekawa-crawler",
+    "crates/kekawa-extractor",
+    "crates/kekawa-store",
+    "crates/kekawa-cli",
+]
+resolver = "2"

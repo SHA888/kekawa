@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target/
+
+# Corpus output directory
+/corpus/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+.windsurf/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
